@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Precision Web Development</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              dark: '#0a0a0a',
+              light: '#f4f4f0',
+              accent: '#3b82f6',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Custom Scrollbar for the Live-Preview Frame */
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: #171717;
+      border-radius: 8px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #333333;
+      border-radius: 8px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: #555555;
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-brand-dark text-brand-light font-sans antialiased selection:bg-white selection:text-black">
+
+  <!-- Navigation -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-brand-dark/80 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="#" class="text-lg font-semibold tracking-tight">DEV.STUDIO</a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-neutral-400">
+        <a href="#work" class="hover:text-white transition-colors">Work</a>
+        <a href="#standards" class="hover:text-white transition-colors">Standards</a>
+        <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+      </nav>
+      <a href="#contact" class="text-xs font-semibold tracking-wider uppercase px-5 py-2.5 bg-white text-black rounded-full hover:bg-neutral-200 transition-all">
+        Let's Build
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex items-center justify-center pt-20 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/10 bg-white/5 text-xs text-neutral-300 mb-8">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        Available for Framer & Webflow Projects
+      </div>
+      <h1 class="text-5xl md:text-7xl font-bold tracking-tight leading-tight mb-6">
+        Translating design into <span class="text-neutral-500">pixel-perfect</span> digital reality.
+      </h1>
+      <p class="text-lg md:text-xl text-neutral-400 max-w-2xl mx-auto mb-10 font-normal leading-relaxed">
+        Specializing in clean, responsive, high-performance web development. No fluff, just seamless design-to-code execution for modern brands.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#work" class="w-full sm:w-auto px-8 py-4 bg-white text-black font-medium rounded-lg hover:bg-neutral-200 transition-all">
+          View Selected Work
+        </a>
+        <a href="#contact" class="w-full sm:w-auto px-8 py-4 bg-transparent border border-white/20 text-white font-medium rounded-lg hover:border-white transition-all">
+          Get in Touch
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Section (With Integrated Scrollable Showcase) -->
+  <section id="work" class="py-32 px-6 border-t border-white/10">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+        <div>
+          <h2 class="text-xs font-semibold tracking-widest text-neutral-400 uppercase mb-3">Portfolio Showcase</h2>
+          <h3 class="text-3xl md:text-4xl font-bold tracking-tight">Recent One-Pager Deployments</h3>
+        </div>
+        <p class="text-neutral-400 text-sm mt-4 md:mt-0 max-w-xs">
+          Built for speed, conversion, and effortless content management across mobile and desktop.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <!-- FEATURED INTEGRATED PROJECT: Long-Form Conversion One-Pager -->
+        <div class="col-span-1 md:col-span-2 bg-gradient-to-b from-neutral-900 to-neutral-950 border border-white/20 rounded-3xl overflow-hidden p-6 md:p-12 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center shadow-2xl">
+          
+          <!-- Left Column: Technical Specs & Description -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 font-mono text-xs uppercase tracking-wider">
+              <span>● Featured Case Study</span>
+            </div>
+            <h4 class="text-2xl md:text-3xl font-bold tracking-tight text-white leading-snug">
+              High-Converting Long-Form Service Architecture
+            </h4>
+            <p class="text-neutral-400 text-sm md:text-base leading-relaxed">
+              A complex, multi-section conversion landing page translated from design to responsive code. Engineered with sticky action bars, multi-tier pricing grids, dynamic FAQ accordions, and optimized asset delivery for instant page loading.
+            </p>
+            
+            <div class="border-t border-white/10 pt-6 grid grid-cols-2 gap-4 font-mono text-xs text-neutral-400">
+              <div>
+                <span class="text-neutral-500 block mb-1">PLATFORM</span>
+                <span class="text-white font-semibold">Webflow / Custom CSS</span>
+              </div>
+              <div>
+                <span class="text-neutral-500 block mb-1">PERFORMANCE</span>
+                <span class="text-emerald-400 font-semibold">99/100 Lighthouse</span>
+              </div>
+              <div>
+                <span class="text-neutral-500 block mb-1">KEY FEATURE</span>
+                <span class="text-white font-semibold">Interactive Pricing & FAQs</span>
+              </div>
+              <div>
+                <span class="text-neutral-500 block mb-1">RESPONSIVE</span>
+                <span class="text-white font-semibold">Mobile-First Fluid Grid</span>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <a href="#contact" class="inline-flex items-center gap-2 text-sm font-semibold text-white bg-white/10 hover:bg-white/20 px-6 py-3 rounded-xl transition-all border border-white/10">
+                <span>Request Similar Build</span>
+                <span>&rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Scrollable Live-Preview Frame -->
+          <div class="lg:col-span-7 bg-neutral-950 border border-white/15 rounded-2xl p-3 md:p-4 relative shadow-inner">
+            <!-- Mac-style Window Bar -->
+            <div class="flex items-center justify-between pb-3 mb-2 border-b border-white/10 px-2">
+              <div class="flex items-center gap-1.5">
+                <div class="w-3 h-3 rounded-full bg-red-500/80"></div>
+                <div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
+                <div class="w-3 h-3 rounded-full bg-emerald-500/80"></div>
+              </div>
+              <div class="text-[11px] font-mono text-neutral-500 flex items-center gap-1 bg-white/5 px-3 py-0.5 rounded-full border border-white/5">
+                <span>🔒 client-conversion-engine.com</span>
+              </div>
+              <div class="text-[11px] font-mono text-emerald-400 animate-pulse hidden sm:block">
+                ● Live Scroll Preview
+              </div>
+            </div>
+
+            <!-- Scrollable Image Container -->
+            <div class="h-[480px] md:h-[550px] overflow-y-auto rounded-xl custom-scrollbar bg-neutral-900 border border-white/5 relative group">
+              <!-- INTEGRATED IMAGE HERE -->
+              <img src="image_809c09.jpg" alt="High-Converting Service One-Pager" class="w-full h-auto block transition-transform duration-700">
+              
+              <!-- Hover Overlay Tip -->
+              <div class="absolute bottom-4 right-4 bg-black/90 backdrop-blur-md text-white text-xs font-mono px-3 py-1.5 rounded-lg border border-white/20 pointer-events-none opacity-80 group-hover:opacity-0 transition-opacity">
+                &darr; Scroll inside frame to explore design
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="group relative bg-neutral-900 border border-white/10 rounded-2xl overflow-hidden hover:border-white/30 transition-all duration-300">
+          <div class="aspect-video bg-neutral-800 w-full overflow-hidden relative">
+            <div class="absolute inset-0 bg-gradient-to-tr from-neutral-900 to-neutral-700 flex items-center justify-center text-neutral-500 font-mono text-sm group-hover:scale-105 transition-transform duration-500">
+              [ E-Commerce Catalog Showcase ]
+            </div>
+          </div>
+          <div class="p-8">
+            <div class="flex items-center justify-between text-xs font-mono text-neutral-400 mb-3">
+              <span>WEBFLOW / CMS</span>
+              <span>2026</span>
+            </div>
+            <h4 class="text-xl font-semibold mb-2 group-hover:text-blue-400 transition-colors">Boutique Lookbook Platform</h4>
+            <p class="text-neutral-400 text-sm leading-relaxed mb-6">
+              A high-contrast, mobile-first product showcase with smooth filtering, customized inquiry links, and optimized asset loading.
+            </p>
+            <span class="text-xs font-semibold uppercase tracking-wider text-white inline-flex items-center gap-1 group-hover:gap-2 transition-all">
+              Explore Build &rarr;
+            </span>
+          </div>
+        </div>
+
+        <!-- Project Card 3 -->
+        <div class="group relative bg-neutral-900 border border-white/10 rounded-2xl overflow-hidden hover:border-white/30 transition-all duration-300">
+          <div class="aspect-video bg-neutral-800 w-full overflow-hidden relative">
+            <div class="absolute inset-0 bg-gradient-to-tr from-neutral-900 to-neutral-800 flex items-center justify-center text-neutral-500 font-mono text-sm group-hover:scale-105 transition-transform duration-500">
+              [ 3D Product Architecture ]
+            </div>
+          </div>
+          <div class="p-8">
+            <div class="flex items-center justify-between text-xs font-mono text-neutral-400 mb-3">
+              <span>FRAMER / MOTION</span>
+              <span>2026</span>
+            </div>
+            <h4 class="text-xl font-semibold mb-2 group-hover:text-blue-400 transition-colors">Modern Interior Showcase</h4>
+            <p class="text-neutral-400 text-sm leading-relaxed mb-6">
+              An elegant one-page brand presentation featuring smooth viewport animations, interactive catalog grids, and direct conversion channels.
+            </p>
+            <span class="text-xs font-semibold uppercase tracking-wider text-white inline-flex items-center gap-1 group-hover:gap-2 transition-all">
+              Explore Build &rarr;
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Development Standards -->
+  <section id="standards" class="py-32 px-6 bg-neutral-900/50 border-t border-white/10">
+    <div class="max-w-6xl mx-auto">
+      <div class="max-w-xl mb-16">
+        <h2 class="text-xs font-semibold tracking-widest text-neutral-400 uppercase mb-3">Execution Standards</h2>
+        <h3 class="text-3xl md:text-4xl font-bold tracking-tight">Why clients trust the build.</h3>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-8 rounded-xl bg-brand-dark border border-white/10">
+          <div class="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center text-white mb-6 font-mono text-sm">01</div>
+          <h4 class="text-lg font-semibold mb-3">Pixel-Perfect Precision</h4>
+          <p class="text-neutral-400 text-sm leading-relaxed">
+            Your Figma or design file is treated as absolute law. Spacing, typography, and visual hierarchy are matched precisely to the pixel.
+          </p>
+        </div>
+        <div class="p-8 rounded-xl bg-brand-dark border border-white/10">
+          <div class="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center text-white mb-6 font-mono text-sm">02</div>
+          <h4 class="text-lg font-semibold mb-3">Mobile-First Engineering</h4>
+          <p class="text-neutral-400 text-sm leading-relaxed">
+            Websites are built from the smallest screen upward, ensuring flawless layout adaptation, touch-friendly interactions, and zero horizontal scroll.
+          </p>
+        </div>
+        <div class="p-8 rounded-xl bg-brand-dark border border-white/10">
+          <div class="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center text-white mb-6 font-mono text-sm">03</div>
+          <h4 class="text-lg font-semibold mb-3">Framer & Webflow Mastery</h4>
+          <p class="text-neutral-400 text-sm leading-relaxed">
+            Clean class naming conventions, structured component trees, and scalable layouts that make future edits effortless for you and your team.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Footer -->
+  <footer id="contact" class="py-32 px-6 border-t border-white/10 text-center">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-4xl md:text-6xl font-bold tracking-tight mb-6">Ready to launch your one-pager?</h2>
+      <p class="text-neutral-400 text-lg mb-10">
+        Have a design ready to go? Let's turn it into a live, high-performing website within your timeline.
+      </p>
+      <a href="mailto:contact@developer.studio?subject=One-Pager%20Development%20Inquiry" class="inline-block px-10 py-5 bg-white text-black font-semibold rounded-full hover:bg-neutral-200 transition-all text-sm uppercase tracking-wider">
+        Start a Project Today
+      </a>
+      <div class="mt-24 text-xs text-neutral-500 font-mono flex flex-col sm:flex-row items-center justify-between border-t border-white/10 pt-8">
+        <span>&copy; 2026 DEV.STUDIO. All rights reserved.</span>
+        <div class="flex gap-6 mt-4 sm:mt-0">
+          <a href="#" class="hover:text-white transition-colors">GitHub</a>
+          <a href="#" class="hover:text-white transition-colors">LinkedIn</a>
+          <a href="#" class="hover:text-white transition-colors">Upwork</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

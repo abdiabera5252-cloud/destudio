@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Precision Web Development</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              dark: '#0a0a0a',
+              light: '#f4f4f0',
+              accent: '#3b82f6',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-brand-dark text-brand-light font-sans antialiased selection:bg-white selection:text-black">
+
+  <!-- Navigation -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-brand-dark/80 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="#" class="text-lg font-semibold tracking-tight">DEV.STUDIO</a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-neutral-400">
+        <a href="#work" class="hover:text-white transition-colors">Work</a>
+        <a href="#standards" class="hover:text-white transition-colors">Standards</a>
+        <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+      </nav>
+      <a href="#contact" class="text-xs font-semibold tracking-wider uppercase px-5 py-2.5 bg-white text-black rounded-full hover:bg-neutral-200 transition-all">
+        Let's Build
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex items-center justify-center pt-20 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/10 bg-white/5 text-xs text-neutral-300 mb-8">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        Available for Framer & Webflow Projects
+      </div>
+      <h1 class="text-5xl md:text-7xl font-bold tracking-tight leading-tight mb-6">
+        Translating design into <span class="text-neutral-500">pixel-perfect</span> digital reality.
+      </h1>
+      <p class="text-lg md:text-xl text-neutral-400 max-w-2xl mx-auto mb-10 font-normal leading-relaxed">
+        Specializing in clean, responsive, high-performance web development. No fluff, just seamless design-to-code execution for modern brands.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#work" class="w-full sm:w-auto px-8 py-4 bg-white text-black font-medium rounded-lg hover:bg-neutral-200 transition-all">
+          View Selected Work
+        </a>
+        <a href="#contact" class="w-full sm:w-auto px-8 py-4 bg-transparent border border-white/20 text-white font-medium rounded-lg hover:border-white transition-all">
+          Get in Touch
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Section (Catalog-Style Grid) -->
+  <section id="work" class="py-32 px-6 border-t border-white/10">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+        <div>
+          <h2 class="text-xs font-semibold tracking-widest text-neutral-400 uppercase mb-3">Portfolio Showcase</h2>
+          <h3 class="text-3xl md:text-4xl font-bold tracking-tight">Recent One-Pager Deployments</h3>
+        </div>
+        <p class="text-neutral-400 text-sm mt-4 md:mt-0 max-w-xs">
+          Built for speed, conversion, and effortless content management across mobile and desktop.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Project Card 1 -->
+        <div class="group relative bg-neutral-900 border border-white/10 rounded-2xl overflow-hidden hover:border-white/30 transition-all duration-300">
+          <div class="aspect-video bg-neutral-800 w-full overflow-hidden relative">
+            <div class="absolute inset-0 bg-gradient-to-tr from-neutral-900 to-neutral-700 flex items-center justify-center text-neutral-500 font-mono text-sm group-hover:scale-105 transition-transform duration-500">
+              [ E-Commerce Catalog Showcase ]
+            </div>
+          </div>
+          <div class="p-8">
+            <div class="flex items-center justify-between text-xs font-mono text-neutral-400 mb-3">
+              <span>WEBFLOW / CMS</span>
+              <span>2026</span>
+            </div>
+            <h4 class="text-xl font-semibold mb-2 group-hover:text-blue-400 transition-colors">Boutique Lookbook Platform</h4>
+            <p class="text-neutral-400 text-sm leading-relaxed mb-6">
+              A high-contrast, mobile-first product showcase with smooth filtering, customized inquiry links, and optimized asset loading.
+            </p>
+            <span class="text-xs font-semibold uppercase tracking-wider text-white inline-flex items-center gap-1 group-hover:gap-2 transition-all">
+              Explore Build &rarr;
+            </span>
+          </div>
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="group relative bg-neutral-900 border border-white/10 rounded-2xl overflow-hidden hover:border-white/30 transition-all duration-300">
+          <div class="aspect-video bg-neutral-800 w-full overflow-hidden relative">
+            <div class="absolute inset-0 bg-gradient-to-tr from-neutral-900 to-neutral-800 flex items-center justify-center text-neutral-500 font-mono text-sm group-hover:scale-105 transition-transform duration-500">
+              [ 3D Product Architecture ]
+            </div>
+          </div>
+          <div class="p-8">
+            <div class="flex items-center justify-between text-xs font-mono text-neutral-400 mb-3">
+              <span>FRAMER / MOTION</span>
+              <span>2026</span>
+            </div>
+            <h4 class="text-xl font-semibold mb-2 group-hover:text-blue-400 transition-colors">Modern Interior Showcase</h4>
+            <p class="text-neutral-400 text-sm leading-relaxed mb-6">
+              An elegant one-page brand presentation featuring smooth viewport animations, interactive catalog grids, and direct conversion channels.
+            </p>
+            <span class="text-xs font-semibold uppercase tracking-wider text-white inline-flex items-center gap-1 group-hover:gap-2 transition-all">
+              Explore Build &rarr;
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Development Standards -->
+  <section id="standards" class="py-32 px-6 bg-neutral-900/50 border-t border-white/10">
+    <div class="max-w-6xl mx-auto">
+      <div class="max-w-xl mb-16">
+        <h2 class="text-xs font-semibold tracking-widest text-neutral-400 uppercase mb-3">Execution Standards</h2>
+        <h3 class="text-3xl md:text-4xl font-bold tracking-tight">Why clients trust the build.</h3>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-8 rounded-xl bg-brand-dark border border-white/10">
+          <div class="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center text-white mb-6 font-mono text-sm">01</div>
+          <h4 class="text-lg font-semibold mb-3">Pixel-Perfect Precision</h4>
+          <p class="text-neutral-400 text-sm leading-relaxed">
+            Your Figma or design file is treated as absolute law. Spacing, typography, and visual hierarchy are matched precisely to the pixel.
+          </p>
+        </div>
+        <div class="p-8 rounded-xl bg-brand-dark border border-white/10">
+          <div class="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center text-white mb-6 font-mono text-sm">02</div>
+          <h4 class="text-lg font-semibold mb-3">Mobile-First Engineering</h4>
+          <p class="text-neutral-400 text-sm leading-relaxed">
+            Websites are built from the smallest screen upward, ensuring flawless layout adaptation, touch-friendly interactions, and zero horizontal scroll.
+          </p>
+        </div>
+        <div class="p-8 rounded-xl bg-brand-dark border border-white/10">
+          <div class="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center text-white mb-6 font-mono text-sm">03</div>
+          <h4 class="text-lg font-semibold mb-3">Framer & Webflow Mastery</h4>
+          <p class="text-neutral-400 text-sm leading-relaxed">
+            Clean class naming conventions, structured component trees, and scalable layouts that make future edits effortless for you and your team.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Footer -->
+  <footer id="contact" class="py-32 px-6 border-t border-white/10 text-center">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-4xl md:text-6xl font-bold tracking-tight mb-6">Ready to launch your one-pager?</h2>
+      <p class="text-neutral-400 text-lg mb-10">
+        Have a design ready to go? Let's turn it into a live, high-performing website within your timeline.
+      </p>
+      <a href="mailto:contact@developer.studio?subject=One-Pager%20Development%20Inquiry" class="inline-block px-10 py-5 bg-white text-black font-semibold rounded-full hover:bg-neutral-200 transition-all text-sm uppercase tracking-wider">
+        Start a Project Today
+      </a>
+      <div class="mt-24 text-xs text-neutral-500 font-mono flex flex-col sm:flex-row items-center justify-between border-t border-white/10 pt-8">
+        <span>&copy; 2026 DEV.STUDIO. All rights reserved.</span>
+        <div class="flex gap-6 mt-4 sm:mt-0">
+          <a href="#" class="hover:text-white transition-colors">GitHub</a>
+          <a href="#" class="hover:text-white transition-colors">LinkedIn</a>
+          <a href="#" class="hover:text-white transition-colors">Upwork</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
